@@ -8,6 +8,7 @@ Welcome to the datasette-resources wiki!
 
 https://gisgeography.com/choropleth-maps-data-classification/
 
+- https://github.com/simonw/datasette/issues/created_by/mroswell
 - https://github.com/simonw/datasette/issues/created_by/@me
 - https://github.com/simonw/datasette/issues/1286
 - https://github.com/simonw/datasette/issues/1285

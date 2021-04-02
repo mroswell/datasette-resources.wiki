@@ -13,3 +13,6 @@ https://gisgeography.com/choropleth-maps-data-classification/
 - https://github.com/simonw/datasette/issues/1286
 - https://github.com/simonw/datasette/issues/1285
 - https://github.com/simonw/datasette/issues/1284
+
+- https://github.com/simonw/datasette-vega/issues/created_by/mroswell
+- https://github.com/simonw/sqlite-utils/issues/created_by/mroswell

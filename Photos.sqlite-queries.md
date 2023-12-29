@@ -25,3 +25,4 @@ ORDER BY Z_PK DESC limit 200;
 
 ModuleNotFoundError: No module named 'sqlite_utils'
 pip3 install sqlite-utils
+datasette install datasette-upload-csvs

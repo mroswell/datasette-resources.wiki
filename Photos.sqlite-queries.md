@@ -29,4 +29,18 @@ pip3 install sqlite-utils
 datasette install datasette-upload-csvs
 datasette install datasette-enrichments
 datasette install datasette-enrichments-jinja
+
+ 1047  pip3 install datasette
+ 1048  datasette
+ 1049  ls
+ 1050  cd Projects
+ 1051  python3 -mvenv venv
+ 1052  source venv/bin/activate\n
+ 1053  pip install -e '.[test]'\n
+ 1054  pip3 install -e '.[test]'\n
+ 1055  datasette --root
+ 1056  datasette --root data.db --create
+ 1057  datasette install datasette-enrichments-opencage
+ 1058  datasette --root data.db --create
+ 1059  datasette install datasette-enrichments-gpt
 ```

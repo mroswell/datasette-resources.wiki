@@ -44,3 +44,7 @@ datasette install datasette-enrichments-jinja
  1058  datasette --root data.db --create
  1059  datasette install datasette-enrichments-gpt
 ```
+amazon textract for OCR
+AWS Account
+debugging tool. Upload Page PDF... really difficult to find.
+API

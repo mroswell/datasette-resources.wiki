@@ -1,5 +1,7 @@
 http://2016.padjo.org/tutorials/sqlite-data-starterpacks/
+```
 SELECT violation_description, COUNT(*) AS count_of_records
 FROM inspection_records
 GROUP BY violation_description
 ORDER BY count_of_records DESC;
+```

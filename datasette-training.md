@@ -8,5 +8,5 @@ ORDER BY count_of_records DESC;
 
 https://www.kaggle.com/datasets
 
-
-% geojson-to-sqlite nh_county_geo.db nh_counties New_Hampshire_County_Boundaries.geojson
+pip install geojson-to-sqlite
+geojson-to-sqlite nh_county_geo.db nh_counties New_Hampshire_County_Boundaries.geojson

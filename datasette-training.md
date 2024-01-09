@@ -7,7 +7,7 @@ ORDER BY count_of_records DESC;
 ```
 
 https://www.kaggle.com/datasets
-
+```
 pip install geojson-to-sqlite
 geojson-to-sqlite nh_county_geo.db nh_counties New_Hampshire_County_Boundaries.geojson
 geojson-to-sqlite baltimore_neighborhoods.db balt_neighborhoods neighborhoods.json
@@ -18,3 +18,4 @@ pip3 install datasette
 datasette install datasette-upload-csvs
 datasette install datasette-enrichments
 datasette install datasette-enrichments-jinja
+```

@@ -18,4 +18,5 @@ pip3 install datasette
 datasette install datasette-upload-csvs
 datasette install datasette-enrichments
 datasette install datasette-enrichments-jinja
+datasette plugins
 ```

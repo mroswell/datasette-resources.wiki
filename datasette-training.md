@@ -21,6 +21,9 @@ datasette install datasette-enrichments-jinja
 datasette plugins
 ```
 ```
+Mac brew install libspatialite
+Linux: pipenv run datasette serve . --load-extension=/usr/lib/x86_64-linux-gnu/mod_spatialite.so
+
 pipenv run datasette serve . --load-extension spatialite
 
 find / -type f -name "filename.ext" 2>/dev/null

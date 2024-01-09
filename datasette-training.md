@@ -20,3 +20,6 @@ datasette install datasette-enrichments
 datasette install datasette-enrichments-jinja
 datasette plugins
 ```
+
+	pipenv run datasette serve . --load-extension spatialite
+

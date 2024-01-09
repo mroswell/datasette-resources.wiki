@@ -34,4 +34,6 @@ mapshaper.org
 
 https://tech.co/news/grok-vs-chatgpt-elon-musk-ai
 https://datasette.io/tutorials/codespaces
+brew update
+brew install spatialite-tools
 

@@ -11,3 +11,10 @@ https://www.kaggle.com/datasets
 pip install geojson-to-sqlite
 geojson-to-sqlite nh_county_geo.db nh_counties New_Hampshire_County_Boundaries.geojson
 geojson-to-sqlite baltimore_neighborhoods.db balt_neighborhoods neighborhoods.json
+
+python3 mvenv venv
+source venv/bin/activate (reverse with deactivate)
+pip3 install datasette
+datasette install datasette-upload-csvs
+datasette install datasette-enrichments
+datasette install datasette-enrichments-jinja

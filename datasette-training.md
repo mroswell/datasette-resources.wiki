@@ -10,3 +10,4 @@ https://www.kaggle.com/datasets
 
 pip install geojson-to-sqlite
 geojson-to-sqlite nh_county_geo.db nh_counties New_Hampshire_County_Boundaries.geojson
+geojson-to-sqlite baltimore_neighborhoods.db balt_neighborhoods neighborhoods.json

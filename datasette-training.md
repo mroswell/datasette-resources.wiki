@@ -24,5 +24,7 @@ datasette plugins
 	pipenv run datasette serve . --load-extension spatialite
 
 find / -type f -name "filename.ext" 2>/dev/null
+ogr2ogr -f GeoJSON output.geojson input.db
+mapshaper.org
 
 

@@ -23,3 +23,6 @@ datasette plugins
 
 	pipenv run datasette serve . --load-extension spatialite
 
+find / -type f -name "filename.ext" 2>/dev/null
+
+

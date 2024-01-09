@@ -20,11 +20,15 @@ datasette install datasette-enrichments
 datasette install datasette-enrichments-jinja
 datasette plugins
 ```
-
-	pipenv run datasette serve . --load-extension spatialite
+```
+pipenv run datasette serve . --load-extension spatialite
 
 find / -type f -name "filename.ext" 2>/dev/null
 ogr2ogr -f GeoJSON output.geojson input.db
+```
+
 mapshaper.org
+
+https://tech.co/news/grok-vs-chatgpt-elon-musk-ai
 
 

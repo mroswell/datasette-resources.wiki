@@ -41,4 +41,13 @@ Two ways to generate a list of fields to exclude
 ```
 <img width="537" alt="Screen Shot 2024-01-27 at 8 02 58 AM" src="https://github.com/mroswell/datasette-resources/assets/192568/a242585a-e542-48bb-9ba3-1c7dede7187b">
 
+```
+% fields=$(cat info.json | jq -r '[.[0].attribute_data[].field] | map("!" + .) | join(" ")')
+% echo $fields
+
+% cat info.json  | jq -r \
+  '[.[0].attribute_data[].field] |
+   map("!" + .) |
+   join(" ")' |
+ awk "{print \"mapshaper wvStateSenateDistricts_wvLegislativeServices_2020_utm83.shp -filter-fields\", \$0, \"-o cleaned_$fname.geojson\"}"
 

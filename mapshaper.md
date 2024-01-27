@@ -39,3 +39,6 @@ Two ways to generate a list of fields to exclude
 % cat StateSenateinfo.json | jq -r '[.[0].attribute_data[].field] | map("!" + .) | join(" ")'
 !AREA !DEVIATION !DISTRICT !DISTRICT_L !F_DEVIATIO !ID !IDEAL_VALU !LOCKED !MEMBERS !MULTIPLE_F !NAME !POPULATION
 ```
+<img width="537" alt="Screen Shot 2024-01-27 at 8 02 58 AM" src="https://github.com/mroswell/datasette-resources/assets/192568/a242585a-e542-48bb-9ba3-1c7dede7187b">
+
+

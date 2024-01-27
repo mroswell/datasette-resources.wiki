@@ -29,3 +29,13 @@ Attribute data
  POPULATION | 102975
 ------------+-------------------
 ```
+
+Two ways to generate a list of fields to exclude
+```
+% cat StateSenateinfo.json | jq -r '.[0].attribute_data[].field' | sed 's/^/!/' | tr '\n' ' '
+
+!AREA !DEVIATION !DISTRICT !DISTRICT_L !F_DEVIATIO !ID !IDEAL_VALU !LOCKED !MEMBERS !MULTIPLE_F !NAME !POPULATION %
+
+% cat StateSenateinfo.json | jq -r '[.[0].attribute_data[].field] | map("!" + .) | join(" ")'
+!AREA !DEVIATION !DISTRICT !DISTRICT_L !F_DEVIATIO !ID !IDEAL_VALU !LOCKED !MEMBERS !MULTIPLE_F !NAME !POPULATION
+```

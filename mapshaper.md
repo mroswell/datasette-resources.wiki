@@ -44,7 +44,7 @@ Two ways to generate a list of fields to exclude
 ```
 % fields=$(cat info.json | jq -r '[.[0].attribute_data[].field] | map("!" + .) | join(" ")')
 % echo $fields
-
+% fname=info.json
 % cat info.json  | jq -r \
   '[.[0].attribute_data[].field] |
    map("!" + .) |
